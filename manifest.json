@@ -1,0 +1,19 @@
+{
+  "name": "คณิตศาสตร์ ป.5–6",
+  "short_name": "Math ป.5-6",
+  "description": "โจทย์คณิตศาสตร์ ป.5-6 พร้อมเฉลยทีละขั้น ครบ 5 หัวข้อ",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#111827",
+  "theme_color": "#111827",
+  "orientation": "any",
+  "lang": "th",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23111827'/><text y='.9em' x='0.1em' font-size='80'>🔢</text></svg>",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
